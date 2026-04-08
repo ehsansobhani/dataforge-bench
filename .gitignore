@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+*.log
+benchmark_results.json
+results_*.json
+__pycache__/
+*.pyc
+.DS_Store
